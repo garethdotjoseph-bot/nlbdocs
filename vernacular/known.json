@@ -268,7 +268,7 @@
     ]
    },
    "page": "https://support.zebra.com/",
-   "source": "https://supportcommunity.zebra.com/articles/en_US/Knowledge/Install-CUPS-driver-for-Zebra-Printer-in-Mac-OS",
+   "source": "https://support.zebra.com/article/Install-CUPS-Driver-for-Zebra-Printer-in-Mac-OS",
    "reviewed": "2026-11-01"
   },
   {
@@ -324,7 +324,7 @@
     ]
    },
    "page": "https://www.vevor.com/",
-   "source": "https://www.vevor.com/pages/download-center-label-printer",
+   "source": "https://document.vevor.online/document/20221128/Vevor%20Y486-Y486BT%20User%20Guide.pdf",
    "reviewed": "2026-11-01"
   },
   {
@@ -567,7 +567,7 @@
    "nativeSince": "52.0",
    "nativeSinceDate": "2021-10",
    "page": "https://www.google.com/drive/download/",
-   "source": "https://knowledge.workspace.google.com/admin/drive/google-drive-for-desktop-release-notes-archive",
+   "source": "https://knowledge.workspace.google.com/admin/drive/google-drive-for-desktop-release-notes-archive?hl=en",
    "quote": "Implemented full support for Apple silicon (M1) Mac computers.",
    "separateDownloads": false,
    "reviewed": "2026-11-01"
@@ -709,7 +709,7 @@
    "name": "Unity Hub",
    "nativeSince": "3.12.0",
    "nativeSinceDate": "2025-04",
-   "page": "https://unity.com/download",
+   "page": "https://docs.unity.com/en-us/hub/install-hub-win-mac",
    "source": "https://unity.com/unity-hub/release-notes",
    "quote": "Added native support for Mac ARM64 (Apple Silicon).",
    "separateDownloads": false,
@@ -750,7 +750,7 @@
   }
  ],
  "schema": 1,
- "serial": 1,
+ "serial": 2,
  "minApp": "1.1",
- "published": "2026-11-03T09:41:32Z"
+ "published": "2026-11-30T14:43:05Z"
 }
