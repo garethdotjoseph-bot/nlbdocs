@@ -654,11 +654,11 @@
    "name": "VMware Fusion",
    "nativeSince": "13.0",
    "nativeSinceDate": "2022-11",
-   "page": "https://knowledge.broadcom.com/external/article/315602",
-   "source": "https://knowledge.broadcom.com/external/article/315602",
-   "quote": "VMware Fusion 13.0 was the first version to support Apple Silicon Mac systems.",
+   "page": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+   "source": "https://www.macrumors.com/2022/11/18/vmware-fusion-13-apple-silicon-macs/",
+   "quote": "Fusion 13 Pro and Fusion 13 Player are compatible with both Intel Macs and Apple silicon Macs equipped with M-series chips, offering native support.",
    "separateDownloads": false,
-   "reviewed": "2026-11-01"
+   "reviewed": "2026-12-08"
   },
   {
    "bundleId": "com.agilebits.onepassword7",
@@ -750,7 +750,7 @@
   }
  ],
  "schema": 1,
- "serial": 2,
+ "serial": 3,
  "minApp": "1.1",
- "published": "2026-11-30T14:43:05Z"
+ "published": "2026-12-08T10:52:41Z"
 }
